@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./js/app.js" defer></script>
+    <script src="./js/medicacionProlongada.js" defer></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Asistente de Medicación</title>
+  </head>
+  <body>
+    <h1>Asistente de Medicación</h1>
+    <p>
+      Con el objeto de cuidar el mayor bien y activo de tu vida, tu asistente
+      virtual de medicación será tu guía en cada día
+    </p>
+    <div class="h3Titulos">
+      <h3 class="h3Medicamentos">Medicamentos de Acción Rápida</h3>
+    </div>
+    <form>
+      <input
+        type="text"
+        id="nombreFormulario"
+        placeholder="Nombre del medicamento"
+        required
+      />
+      <input
+        type="number"
+        id="frecuenciaFormulario"
+        placeholder="Cada cuántas horas tomar"
+        required
+      />
+      <input
+        type="number"
+        id="ultimaTomaFormulario"
+        placeholder="Última toma"
+        required
+      />
+      <input
+        type="number"
+        id="stockFormulario"
+        placeholder="Stock disponible"
+        required
+      />
+      <button type="button" id="botonNuevoMedicamento">
+        Agregar Medicamento
+      </button>
+
+      <div id="medicacion-container"></div>
+      <div class="h3Titulos">
+        <h3 class="h3Medicamentos">Medicamentos de Toma Prolongada</h3>
+      </div>
+      <div id="medicacion-prolongada"></div>
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

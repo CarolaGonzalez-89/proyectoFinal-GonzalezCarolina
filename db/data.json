@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Diurex",
+    "frecuenciaDeToma": 24,
+    "ultimaToma": 9,
+    "stockDeMedicamento": 10
+  },
+  {
+    "id": 2,
+    "nombre": "Aclosan",
+    "frecuenciaDeToma": 24,
+    "ultimaToma": 6,
+    "stockDeMedicamento": 5
+  },
+  {
+    "id": 3,
+    "nombre": "Urokit",
+    "frecuenciaDeToma": 24,
+    "ultimaToma": 6,
+    "stockDeMedicamento": 5
+  }
+]
